@@ -1,14 +1,15 @@
 <div align="center">
 
-<img src="assets/profile-hero.svg" alt="Daniel Rodriguez Herrera — Software Engineer | Backend, Integration, Automation and Quality" width="100%"/>
+<img src="assets/profile-hero.svg" alt="Daniel Rodríguez Herrera, backend and integration engineer. I design backend systems that keep working when a provider fails, load spikes or operations change." width="100%"/>
 
 <br/>
 
-**Full Stack Development** · **Systems Integration** · **Process Automation**
+**Backend engineering** · **Systems integration** · **Growing into technical leadership**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0C1526?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-rodriguez-herrera)
-[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-0C1526?style=flat-square&logo=gmail&logoColor=white)](mailto:daniel199907@gmail.com)
-![Based in](https://img.shields.io/badge/Based%20in-Cuernavaca%2C%20Mexico-355E68?style=flat-square)
+[![Portfolio](https://img.shields.io/badge/Portfolio-danielherrodri.tech-111418?style=flat-square)](https://danielherrodri.tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-111418?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-rodriguez-herrera)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-111418?style=flat-square&logo=gmail&logoColor=white)](mailto:daniel199907@gmail.com)
+![Based in](https://img.shields.io/badge/Based%20in-Cuernavaca%2C%20Mexico-FF5A1F?style=flat-square)
 
 </div>
 
@@ -16,36 +17,37 @@
 
 ## About me
 
-I'm an **Information and Communication Technology engineer** building and maintaining software since **2021**, first at **izzi telecom** and now at **BBVA México**.
+I'm a **backend and integration engineer**. I design backend systems that keep working when a provider fails, load spikes, or operations change.
 
-I enjoy turning complex operational problems into systems that work. It might start with an incident, a repetitive manual task, or two applications that don't communicate. My approach is to **understand the root cause, map the business rules, implement the solution, and validate the outcome**.
+I've been building software since **2021**, first at **izzi telecom** and now at **BBVA Technology**. Most of my work starts with an operational problem: an incident, a manual hand-off, or two systems that don't talk to each other. I trace the root cause, map the business rules, make the design decision, and check the result.
 
-My work spans APIs, backend services, databases, and web interfaces. Outside my day job, I lead independent software projects from product definition through development and testing, using AI-assisted development as part of a reviewable engineering process.
+I'm working toward **leading technical initiatives**: writing the design, weighing the trade-offs, and taking it to production with the team.
 
-## What I build
+## What I work on
 
 | Focus | How I approach it |
 | :-- | :-- |
-| **Full-stack applications** | Backend services, REST APIs, relational data models, and practical web interfaces |
-| **Systems integration** | Connecting services and data to reduce manual hand-offs |
-| **Process automation** | Turning business rules into configurable assignment, prioritization, and notification workflows |
-| **Reliability & recovery** | Root-cause analysis, retry strategies, failure handling, and operational controls |
-| **Engineering delivery** | Automated tests, CI workflows, environment separation, and documented decisions |
+| **Backend services** | REST APIs, relational data models, queues, and the business rules behind them |
+| **Systems integration** | Connecting services and providers so data moves without manual hand-offs |
+| **Reliability under failure** | Root-cause analysis, retries, the Outbox pattern, and controls for when a provider fails |
+| **Performance under load** | Making heavy queries lighter and less frequent so operations hold at peak hours |
+| **Design decisions** | Short design docs: context, decision, what I ruled out, and what it costs |
 
 ## Professional experience
 
-### BBVA México <sub>2024 – Present</sub>
+### BBVA Technology <sub>2024 – Present</sub>
 
-**Software engineering · Integration · Operational reliability**
+**Backend engineering · Integration · Operational reliability**
 
-- Investigated saturation and failure handling in a bulk email processing service, then proposed and implemented a redesign with prioritization and retry mechanisms. **The change was approved and implemented; production enablement is still pending.**
-- Work across applications, APIs, and operational workflows to trace incidents to their causes and turn improvement proposals into working software.
+- Redesigned how a bulk notification service handles failures. The provider got saturated and answered 429, and failed notifications were lost without a trace. I proposed storing each notification in an **Outbox, in the same transaction as the change**, and dispatching it at the pace the provider can handle. **My lead approved it, and it now runs in part of the modules.**
+- Trace incidents across applications, APIs, and operational workflows to their causes, and turn improvement proposals into working software.
 
 ### izzi telecom <sub>2021 – 2024</sub>
 
-**Full-stack development · Internal business applications**
+**Backend and full-stack development · Internal business applications**
 
-- Built a **rule-based incident assignment system** for call center agents, supporting configurable routing and per-area quotas.
+- Built, on my own, the **activity assignment system** the call center used nationwide. Work came in from Excel or the database, and each manager split it with their own rules. The system assigns by each manager's rules, only to available agents, with a required close for every ticket.
+- Kept **collections running at peak hours without new servers**. Reports and call assignment were saturating the infrastructure, so I made the heaviest queries lighter and less frequent, and spread the records so assignments didn't lock up.
 - Developed and maintained internal applications across backend, databases, and web interfaces using Laravel, PHP, JavaScript, Node.js, Vue.js, MySQL, and SQL Server.
 
 ## Featured projects
@@ -113,10 +115,6 @@ That curiosity carries over to engineering: **understand how something works, th
 
 <div align="center">
 
-**Let's connect**
-
-[LinkedIn](https://www.linkedin.com/in/daniel-rodriguez-herrera) · [Email](mailto:daniel199907@gmail.com) · Cuernavaca, Morelos, Mexico
-
-<sub>Systems that solve real problems. Engineering backed by evidence.</sub>
+**[danielherrodri.tech](https://danielherrodri.tech)** · [LinkedIn](https://www.linkedin.com/in/daniel-rodriguez-herrera) · Cuernavaca, Morelos, Mexico
 
 </div>
